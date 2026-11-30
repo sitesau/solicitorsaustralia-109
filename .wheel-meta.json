@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1032,
+  "structure": "umbrella",
+  "slug": "solicitorsaustralia-109",
+  "project": "solicitors-in-australia-faq-d6d7e813a6bf2a8adb04afa475af50c43d1",
+  "parent_t1_ref": "solicitorsaustralia-154",
+  "node_role": "feeder",
+  "money_target": "solicitorsaustralia.com.au",
+  "primary_kw": "solicitors in australia faq",
+  "intended_url": "https://sites-e470-2.web.app/solicitors-in-australia-faq-d6d7e813a6bf2a8adb04afa475af50c43d1/",
+  "tier": "T2",
+  "writeback_nonce": "00204cd9671de166",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/solicitors-in-australia-40dc55bb2e02f135942538086a6702412948e1f/",
+      "anchor": "the solicitors in australia overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
